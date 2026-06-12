@@ -1,0 +1,47 @@
+body{
+    text-align: center;
+}
+#outer{
+    height:fit-content;
+    width: 500px;
+    background-color: aliceblue;
+    border: 2px solid grey;
+    border-radius: 10px;
+    margin-left: 500px;
+}
+p{
+    font-size: 20px;
+}
+hr{
+   background-color: grey;
+   height: 3px;
+   border-radius: 1px;
+}
+#star{
+    font-size: 50px;
+    color: rgb(230, 226, 226);
+    line-height: 2px;
+}
+
+#numbers{
+    margin-top: 2px;
+    display: inline-block;
+    border: 2px solid grey;
+    border-radius: 25px;
+    padding: 20px 10px 20px 10px;
+
+}
+.satisfaction{
+    display: inline-block;
+    color: grey;
+    margin-top: auto;
+}
+#very_satisfied{
+    margin-left: 140px;
+}
+#suggestion{
+    color: grey;
+    font-size:20px;
+    border-radius: 20px;
+    padding: 10px;
+}
